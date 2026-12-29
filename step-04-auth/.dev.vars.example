@@ -1,0 +1,4 @@
+# Copy of .dev.vars without the real value. To create .dev.vars, run: npm run setup
+BETTER_AUTH_SECRET=<a-long-random-secret>
+# Only needed to send real password reset emails from your own computer.
+RESEND_API_KEY=<your-resend-api-key>
