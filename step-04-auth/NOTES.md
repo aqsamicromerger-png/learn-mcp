@@ -6,7 +6,7 @@ Route: FDE Hackathon
 
 Hours: total 5
 
-Defence video: TODO
+Defence video: https://youtu.be/xc-JidxM13E
 
 ## What I built and how to run it
 
